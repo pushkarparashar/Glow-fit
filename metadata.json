@@ -1,0 +1,6 @@
+{
+  "name": "Face Diet & Skincare AI",
+  "description": "Get personalized skincare routines, face-contouring exercises, and targeted skin-glowing diet plans based on AI analysis of your face.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
